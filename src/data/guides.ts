@@ -18,6 +18,7 @@ import giftComparisonImage from '../assets/images/blog/gift-comparison.jpg';
 import ecoGiftImage from '../assets/images/blog/eco-friendly-gift.jpg';
 import onlineSurpriseImage from '../assets/images/blog/online-surprise.jpg';
 import heartfeltMessageImage from '../assets/images/blog/heartfelt-message.jpg';
+import giftUniqueImage from '../assets/images/blog/gift-unique.jpg';
 import anniversaryNewImage from '../assets/images/blog/anniversary-new.jpg';
 import congratulationsNewImage from '../assets/images/blog/congratulations-new.jpg';
 import weddingDigitalNewImage from '../assets/images/blog/wedding-digital-new.jpg';
@@ -40,6 +41,10 @@ export function sortNewestFirst<T extends { path: string; date?: string }>(guide
 
 export const BLOG_POSTS: GiftGuide[] = [
   {
+    title: 'Anniversary Message Ideas for Every Milestone Year',
+    excerpt:
+      'Anniversary message ideas for every milestone year, from the first year to the fiftieth, with simple wording tips and examples.',
+    path: '/anniversary-message-ideas-milestone-year',
     image: anniversaryNewImage,
     alt: 'Couple celebrating wedding anniversary with flowers',
     tag: 'Messages',
