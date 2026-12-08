@@ -18,7 +18,11 @@ import giftComparisonImage from '../assets/images/blog/gift-comparison.jpg';
 import ecoGiftImage from '../assets/images/blog/eco-friendly-gift.jpg';
 import onlineSurpriseImage from '../assets/images/blog/online-surprise.jpg';
 import heartfeltMessageImage from '../assets/images/blog/heartfelt-message.jpg';
-import giftUniqueImage from '../assets/images/blog/gift-unique.jpg';
+import anniversaryNewImage from '../assets/images/blog/anniversary-new.jpg';
+import congratulationsNewImage from '../assets/images/blog/congratulations-new.jpg';
+import weddingDigitalNewImage from '../assets/images/blog/wedding-digital-new.jpg';
+import mothersDayNewImage from '../assets/images/blog/mothers-day-new.jpg';
+import graduationVirtualNewImage from '../assets/images/blog/graduation-virtual-new.jpg';
 
 export interface GiftGuide {
   title: string;
@@ -35,6 +39,52 @@ export function sortNewestFirst<T extends { path: string; date?: string }>(guide
 }
 
 export const BLOG_POSTS: GiftGuide[] = [
+  {
+    image: anniversaryNewImage,
+    alt: 'Couple celebrating wedding anniversary with flowers',
+    tag: 'Messages',
+    date: '2026-12-08',
+  },
+  {
+    title: 'Congratulations Gift Ideas for Every Achievement',
+    excerpt:
+      'Meaningful congratulations gift ideas for graduations, promotions, engagements and more, including digital options.',
+    path: '/congratulations-gift-ideas-every-achievement',
+    image: congratulationsNewImage,
+    alt: 'Person opening a gift box with celebration',
+    tag: 'Gift ideas',
+    date: '2026-12-08',
+  },
+  {
+    title: 'Digital Wedding Gift Ideas When You Can’t Attend in Person',
+    excerpt:
+      'Thoughtful digital wedding gift ideas when you can’t attend in person, from cash funds to personalised digital gifts.',
+    path: '/digital-wedding-gift-ideas-cant-attend',
+    image: weddingDigitalNewImage,
+    alt: 'Wedding couple receiving a digital gift on a laptop',
+    tag: 'Weddings',
+    date: '2026-12-08',
+  },
+  {
+    title: 'Mother’s Day Gift Ideas That Feel Personal (No Shipping Needed)',
+    excerpt:
+      'Personal Mother’s Day gift ideas with no shipping needed, including photo gifts, voice messages and digital keepsakes.',
+    path: '/mothers-day-gift-ideas-personal-no-shipping',
+    image: mothersDayNewImage,
+    alt: 'Mother smiling while holding a phone with a photo gift',
+    tag: 'Gift ideas',
+    date: '2026-12-08',
+  },
+  {
+    title: 'Virtual Graduation Gift Ideas to Celebrate Their Big Day',
+    excerpt:
+      'Virtual graduation gift ideas to celebrate their big day from afar, with digital gifts, messages and experiences.',
+    path: '/virtual-graduation-gift-ideas-celebrate',
+    image: graduationVirtualNewImage,
+    alt: 'Graduate celebrating with a virtual gift on screen',
+    tag: 'Graduation',
+    date: '2026-12-08',
+  },
   {
     title: 'How to Surprise Someone Online: 15 Creative Ideas',
     excerpt:
