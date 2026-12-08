@@ -17,6 +17,11 @@ import ecoGiftImage from '../../assets/images/blog/eco-friendly-gift.jpg';
 import onlineSurpriseImage from '../../assets/images/blog/online-surprise.jpg';
 import heartfeltMessageImage from '../../assets/images/blog/heartfelt-message.jpg';
 import giftUniqueImage from '../../assets/images/blog/gift-unique.jpg';
+import anniversaryNewImage from '../../assets/images/blog/anniversary-new.jpg';
+import congratulationsNewImage from '../../assets/images/blog/congratulations-new.jpg';
+import weddingDigitalNewImage from '../../assets/images/blog/wedding-digital-new.jpg';
+import mothersDayNewImage from '../../assets/images/blog/mothers-day-new.jpg';
+import graduationVirtualNewImage from '../../assets/images/blog/graduation-virtual-new.jpg';
 import type { LandingImageKey } from '../../data/landingPages';
 
 export const LANDING_IMAGES: Record<LandingImageKey, string> = {
@@ -39,4 +44,9 @@ export const LANDING_IMAGES: Record<LandingImageKey, string> = {
   'online-surprise': onlineSurpriseImage,
   'heartfelt-message': heartfeltMessageImage,
   'gift-unique': giftUniqueImage,
+  'anniversary-message': anniversaryNewImage,
+  'congratulations-gift': congratulationsNewImage,
+  'wedding-digital': weddingDigitalNewImage,
+  'mothers-day-gift': mothersDayNewImage,
+  'graduation-virtual': graduationVirtualNewImage,
 };

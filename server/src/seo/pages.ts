@@ -51,6 +51,41 @@ const GUIDE_PREVIEWS = [
 
 const BLOG_ARTICLES = [
   {
+    title: 'Anniversary Message Ideas for Every Milestone Year',
+    excerpt:
+      'Anniversary message ideas for every milestone year, from the first year to the fiftieth, with wishes for a husband, wife or parents.',
+    path: '/anniversary-message-ideas-milestone-year',
+    date: '2026-12-08',
+  },
+  {
+    title: 'Congratulations Gift Ideas for Every Achievement',
+    excerpt:
+      'Congratulations gift ideas for graduations, promotions, new homes and new babies, plus message ideas to share your pride.',
+    path: '/congratulations-gift-ideas-every-achievement',
+    date: '2026-12-08',
+  },
+  {
+    title: "Digital Wedding Gift Ideas When You Can't Attend in Person",
+    excerpt:
+      "Thoughtful digital wedding gift ideas when you can't attend, from registry contributions to photo and voice keepsakes.",
+    path: '/digital-wedding-gift-ideas-cant-attend',
+    date: '2026-12-08',
+  },
+  {
+    title: "Mother's Day Gift Ideas That Feel Personal (No Shipping Needed)",
+    excerpt:
+      "Personal Mother's Day gift ideas with no shipping needed, including photo gifts, voice messages and digital keepsakes.",
+    path: '/mothers-day-gift-ideas-personal-no-shipping',
+    date: '2026-12-08',
+  },
+  {
+    title: 'Virtual Graduation Gift Ideas to Celebrate Their Big Day',
+    excerpt:
+      'Virtual graduation gift ideas that feel personal, plus proud of you messages and online party tips for graduates.',
+    path: '/virtual-graduation-gift-ideas-celebrate',
+    date: '2026-12-08',
+  },
+  {
     title: 'How to Surprise Someone Online: 15 Creative Ideas',
     excerpt:
       '15 creative online surprise ideas for partners, friends and family far away, from virtual parties to voice note gifts.',

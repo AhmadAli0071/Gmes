@@ -38,7 +38,12 @@ export type LandingImageKey =
   | 'eco-gift'
   | 'online-surprise'
   | 'heartfelt-message'
-  | 'gift-unique';
+  | 'gift-unique'
+  | 'anniversary-message'
+  | 'congratulations-gift'
+  | 'wedding-digital'
+  | 'mothers-day-gift'
+  | 'graduation-virtual';
 
 export interface LandingPage {
   slug: LandingView;
@@ -3774,6 +3779,973 @@ const NEW_LANDING_PAGES: LandingPage[] = [
       { label: 'Digital gifts for parents abroad', path: '/digital-gifts-for-parents-living-abroad' },
       { label: 'Create a virtual gift', path: '/create' },
       { label: 'Instant gift ideas', path: '/instant-gift-ideas' },
+    ],
+  },
+  {
+    slug: 'anniversary-message-ideas-milestone-year',
+    keyword: 'anniversary message ideas',
+    metaTitle: 'Anniversary Message Ideas for Every Milestone Year',
+    metaDescription:
+      'Find anniversary message ideas for every milestone year, with wishes for a husband, wife, or parents and simple tips to make your words personal.',
+    layout: 'banner',
+    image: { key: 'anniversary-message', alt: 'Couple in wedding attire kissing by a lake' },
+    article: { datePublished: '2026-12-08', dateModified: '2026-12-08' },
+    h1: 'Anniversary Message Ideas for Every Milestone Year',
+    intro:
+      'An anniversary is a pause in a busy life to say, "Look how far we\'ve come." The right words can make your partner feel seen, appreciated, and chosen all over again. Yet many people stare at a blank card and end up writing "Happy anniversary, love you." There\'s nothing wrong with that, but you can say so much more with just a few extra lines. This guide shares anniversary message ideas for every milestone, from the first year to decades together, plus wishes for your husband, wife, and parents.',
+    blocks: [
+      { kind: 'h2', text: 'Why Does an Anniversary Message Matter?' },
+      {
+        kind: 'p',
+        text: 'Couples often celebrate with dinners, flowers, or gifts. A message adds something those can\'t: your own words about your shared life.',
+      },
+      { kind: 'p', text: 'A thoughtful anniversary message can:' },
+      {
+        kind: 'ul',
+        items: [
+          'Remind your partner of moments they may have forgotten',
+          'Show gratitude for the effort they put into the relationship',
+          'Reaffirm your commitment for the years ahead',
+          'Become a keepsake they reread on future anniversaries',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'Wedding anniversaries have been marked in many cultures for centuries, often with traditional themes for certain years, like paper for the first and silver for the 25th. Those themes can also inspire what you write.',
+      },
+      { kind: 'h2', text: 'How to Write a Personal Anniversary Message' },
+      { kind: 'p', text: 'Use this simple four-step formula:' },
+      {
+        kind: 'ul',
+        items: [
+          'Start with a memory. Mention your wedding day, first date, or a moment from this year.',
+          'Name something you appreciate. Be specific about what they do or who they are.',
+          'Reflect on growth. Say how your relationship has changed or deepened.',
+          'Look ahead. Share a hope or promise for the coming year.',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'If you\'d like more help with wording, this guide on [how to write a heartfelt message](/write-heartfelt-message-any-occasion) covers useful techniques.',
+      },
+      { kind: 'h2', text: 'First Anniversary Message Ideas' },
+      {
+        kind: 'p',
+        text: 'The first year is full of firsts: first home, first arguments, first traditions. Celebrate them:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          '"One year ago, I promised you forever. Twelve months in, I\'d make that promise again in a heartbeat. Happy first anniversary."',
+          '"Our first year taught me that home isn\'t a place. It\'s you. Thank you for the laughter, the patience, and every late-night talk."',
+          '"From learning each other\'s habits to building our own routines, this year has been my favorite chapter so far."',
+        ],
+      },
+      { kind: 'h3', text: '1 Year Anniversary Ideas for Dating Couples' },
+      { kind: 'p', text: 'Not every anniversary is a wedding anniversary. If you\'ve been dating for a year, try:' },
+      {
+        kind: 'ul',
+        items: [
+          '"A year ago, I didn\'t know how much one person could change my world. Happy one year, my love."',
+          '"365 days of you, and I\'m still not bored. Here\'s to many more adventures."',
+          '"Thank you for this year of inside jokes, long talks, and making ordinary days feel special."',
+        ],
+      },
+      { kind: 'h2', text: 'Anniversary Messages for Milestone Years' },
+      { kind: 'h3', text: '5th Anniversary' },
+      {
+        kind: 'p',
+        text: '"Five years, countless memories, and a love that keeps growing. Thank you for building this life with me."',
+      },
+      { kind: 'h3', text: '10th Anniversary Ideas' },
+      {
+        kind: 'p',
+        text: 'A decade together deserves something extra. Pair your message with a look back at the years you\'ve shared: "Ten years ago, we started something beautiful. We\'ve grown, changed, and faced hard days, but we always chose each other. I\'d choose you again."',
+      },
+      { kind: 'h3', text: '25th Anniversary' },
+      {
+        kind: 'p',
+        text: '"A quarter of a century together. You\'ve been my partner, my best friend, and my safe place. Happy silver anniversary."',
+      },
+      { kind: 'h3', text: '50th Anniversary' },
+      {
+        kind: 'p',
+        text: '"Fifty years of love, patience, and partnership. Your story is an inspiration to everyone who knows you."',
+      },
+      { kind: 'h2', text: 'Anniversary Wishes for Husband' },
+      {
+        kind: 'ul',
+        items: [
+          '"Happy anniversary to the man who makes me laugh every day and holds me up on the hard ones. I love you more each year."',
+          '"Thank you for being my partner in everything, from big decisions to grocery runs. Life with you is my favorite adventure."',
+          '"You\'ve kept every promise you made on our wedding day, and then some. Happy anniversary, my love."',
+        ],
+      },
+      { kind: 'h2', text: 'Anniversary Message for Wife' },
+      {
+        kind: 'ul',
+        items: [
+          '"To my wife: you turned a house into a home and a life into a love story. Happy anniversary."',
+          '"Every year with you feels like a gift I didn\'t know I deserved. Thank you for loving me so well."',
+          '"I still get butterflies when you walk into a room. Happy anniversary to the woman who has my heart."',
+        ],
+      },
+      { kind: 'h2', text: 'Anniversary Message for Parents' },
+      {
+        kind: 'p',
+        text: 'Your parents\' anniversary is a chance to honor the example they set:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          '"Happy anniversary, Mom and Dad. Thank you for showing us what real love and teamwork look like."',
+          '"Your marriage has been the foundation of our family. Wishing you many more years of happiness together."',
+          '"Watching you two support each other through every season has taught me more than any book could. Happy anniversary."',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'If your parents live in another city or country, a digital gift can carry your message across the distance, along with family photos and a voice note. See our [digital gifts for parents living abroad](/digital-gifts-for-parents-living-abroad) for more ideas.',
+      },
+      { kind: 'h2', text: 'Short Anniversary Quotes for Couples' },
+      { kind: 'p', text: 'For cards, captions, or gift notes, short lines work well:' },
+      {
+        kind: 'ul',
+        items: [
+          '"Still my favorite person."',
+          '"Another year of choosing us."',
+          '"Home is wherever you are."',
+          '"Better together, every year."',
+          '"Here\'s to us, then, now, and always."',
+        ],
+      },
+      { kind: 'h2', text: 'Romantic Anniversary Surprise Ideas' },
+      { kind: 'p', text: 'Words can be delivered in memorable ways. Some ideas:' },
+      {
+        kind: 'ul',
+        items: [
+          'Record a voice message reading your anniversary note aloud',
+          'Create a photo timeline from your wedding day to today',
+          'Recreate your first date at the same place, or online if you\'re apart',
+          'Hide notes around the house with a memory on each one',
+          'Send a digital anniversary card with photos and a personal message',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'With GEMS, you can [create a digital anniversary gift](/create) that combines your photos, a recorded message, and a note inside a 3D gift box, shared with one link.',
+      },
+      { kind: 'h2', text: 'Common Mistakes to Avoid' },
+      {
+        kind: 'ul',
+        items: [
+          'Relying only on generic quotes without a personal line',
+          'Bringing up past arguments in a negative way',
+          'Making the message mainly about yourself',
+          'Writing so much that the main feeling gets lost',
+          'Forgetting the date, so set a reminder a week ahead',
+        ],
+      },
+      { kind: 'h2', text: 'Celebrating Your Love Story, One Year at a Time' },
+      {
+        kind: 'p',
+        text: 'The best anniversary messages aren\'t the most poetic. They\'re the ones that mention a real memory, thank your partner for something specific, and look forward with hope. Whether it\'s your first anniversary or your fiftieth, take a few minutes to write something honest. Those few lines may become one of the keepsakes your partner treasures most.',
+      },
+    ],
+    ctaHeading: 'Send Your Anniversary Words as a Gift',
+    ctaBody:
+      'Pair your message with photos and a recorded note inside a GEMS digital gift box. One link, made for the two of you.',
+    faqs: [
+      { q: 'What should I write in an anniversary message?', a: 'Share a favorite memory, thank your partner for something specific, and express a hope for the year ahead. Personal details make it feel more meaningful than a generic quote.' },
+      { q: 'What is a good first anniversary message?', a: 'Reflect on the firsts you shared during the year, like your first home or traditions. Tell your partner you\'d make the same promise again.' },
+      { q: 'How do I write an anniversary message for my parents?', a: 'Thank them for the example of love and teamwork they\'ve shown. Add a wish for many more happy years together.' },
+      { q: 'What are traditional anniversary themes by year?', a: 'Common traditions include paper for the first year, silver for the 25th, and gold for the 50th. These themes can inspire both your gift and your message.' },
+      { q: 'How can I surprise my partner on our anniversary?', a: 'Record a voice message, create a photo timeline, or recreate your first date. A personal digital gift is also a sweet option if you\'re apart.' },
+    ],
+    related: [
+      { label: 'Anniversary digital gift', path: '/anniversary-digital-gift' },
+      { label: 'Write a heartfelt message', path: '/write-heartfelt-message-any-occasion' },
+      { label: 'Create a virtual gift', path: '/create' },
+    ],
+  },
+  {
+    slug: 'congratulations-gift-ideas-every-achievement',
+    keyword: 'congratulations gift ideas',
+    metaTitle: 'Congratulations Gift Ideas for Every Achievement',
+    metaDescription:
+      'Find congratulations gift ideas for every achievement, from a new job or promotion to a new home or baby, plus message ideas to share your pride.',
+    layout: 'banner',
+    image: { key: 'congratulations-gift', alt: 'Person celebrating with colorful confetti falling' },
+    article: { datePublished: '2026-12-08', dateModified: '2026-12-08' },
+    h1: 'Congratulations Gift Ideas for Every Achievement',
+    intro:
+      'Someone you care about just reached a big moment. Maybe they landed a new job, earned a promotion, bought a home, got engaged, or welcomed a baby. A quick "congrats!" text is nice, but sometimes you want to do a little more. The right gift shows you noticed the effort behind the achievement and that you\'re genuinely happy for them. This guide shares congratulations gift ideas for life\'s biggest milestones, plus message ideas you can adapt to say how proud you are.',
+    blocks: [
+      { kind: 'h2', text: 'What Makes a Good Congratulations Gift?' },
+      { kind: 'p', text: 'A thoughtful congratulations gift usually:' },
+      {
+        kind: 'ul',
+        items: [
+          'Fits the achievement, whether it\'s career, home, family, or personal',
+          'Recognizes the effort behind the success',
+          'Arrives close to the moment, while the excitement is fresh',
+          'Includes a personal message, so it doesn\'t feel generic',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'Timing matters. A gift sent within a few days of the news often feels more meaningful than a bigger gift weeks later.',
+      },
+      { kind: 'h2', text: 'Congratulations Gift Ideas for Any Occasion' },
+      { kind: 'h3', text: '1. A Personalized Digital Gift' },
+      {
+        kind: 'p',
+        text: 'Combine photos, a heartfelt written message, and a recorded voice note in one celebratory keepsake. It works for almost any achievement and arrives instantly. With GEMS, you can [create a congratulations gift with photos, your message, and a voice recording](/create) inside a 3D gift box, then share it with one link.',
+      },
+      { kind: 'h3', text: '2. A Celebration Meal Delivery' },
+      { kind: 'p', text: 'Order dinner or a dessert from their favorite restaurant so they can celebrate without cooking.' },
+      { kind: 'h3', text: '3. An Experience to Mark the Moment' },
+      { kind: 'p', text: 'Experiences turn an achievement into a memory:' },
+      {
+        kind: 'ul',
+        items: [
+          'Dinner at a restaurant they\'ve wanted to try',
+          'Concert or theater tickets',
+          'A spa day or relaxing activity',
+          'A class in something they enjoy',
+        ],
+      },
+      { kind: 'h3', text: '4. A Group Video Message' },
+      {
+        kind: 'p',
+        text: 'Ask friends, family, or colleagues to record short congratulations clips. Combine them into one video that feels like a celebration.',
+      },
+      { kind: 'h2', text: 'New Job Congratulations Gift Ideas' },
+      {
+        kind: 'p',
+        text: 'Starting a new role can be exciting and a little nerve-wracking. Helpful and encouraging ideas include:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          'A quality notebook, planner, or desk accessory',
+          'A coffee shop gift card for their first week',
+          'A subscription to a productivity or learning app',
+          'A voice message wishing them luck on their first day',
+          'A "first day" breakfast delivery',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'New job congratulations message: "Congratulations on the new job! They\'re lucky to have you. I can\'t wait to hear all about your first week. You\'ve earned every bit of this."',
+      },
+      { kind: 'h2', text: 'Promotion Gift Ideas' },
+      { kind: 'p', text: 'A promotion recognizes hard work over time. Mark it with:' },
+      {
+        kind: 'ul',
+        items: [
+          'A celebratory dinner, in person or delivered',
+          'A professional item, like a leather portfolio or a nice pen',
+          'An online leadership or skills course',
+          'A personal note about qualities you\'ve seen in them',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'Promotion message: "So proud of you! This promotion is proof of the dedication you\'ve shown for years. Here\'s to the next big step."',
+      },
+      { kind: 'h2', text: 'Congratulations on Your New Home' },
+      {
+        kind: 'p',
+        text: 'Moving into a new home is a major milestone, and many cultures celebrate it with a housewarming party. Thoughtful gifts include:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          'A houseplant or herb kit',
+          'A local restaurant gift card for nights when they\'re too tired to cook',
+          'A custom illustration of their new home',
+          'A digital photo gift celebrating their journey to homeownership',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'New home message: "Congratulations on your new home! May it be filled with laughter, good food, and many happy memories."',
+      },
+      { kind: 'h2', text: 'New Baby Congratulations Message and Gift Ideas' },
+      { kind: 'p', text: 'New parents often appreciate practical help as much as gifts:' },
+      {
+        kind: 'ul',
+        items: [
+          'A meal delivery during the first weeks',
+          'A digital album to store baby\'s first photos',
+          'A recorded message of love from family',
+          'An offer of your time, like running errands or babysitting later',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'New baby congratulations message: "Welcome to the world, little one! Congratulations to the new parents. Wishing you endless cuddles, a little sleep, and so much joy."',
+      },
+      { kind: 'h2', text: 'Congrats on Engagement Message and Gift Ideas' },
+      { kind: 'p', text: 'Engagements are exciting, and couples often enjoy gifts that celebrate their story:' },
+      {
+        kind: 'ul',
+        items: [
+          'A "story of us" photo timeline',
+          'A champagne or dessert delivery',
+          'A voice message from friends and family',
+          'A wedding planning notebook or app subscription',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'Engagement message: "Congratulations on your engagement! Watching your love grow has been beautiful. I can\'t wait to celebrate with you both."',
+      },
+      { kind: 'h2', text: 'Proud of You Gift Ideas for Personal Achievements' },
+      {
+        kind: 'p',
+        text: 'Not every achievement comes with a title or certificate. Celebrate personal wins too, like finishing a marathon, recovering from a hard year, or launching a side project:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          'A handwritten-style letter about why you\'re proud',
+          'A photo story of their journey to this moment',
+          'A small treat delivery with a "you did it" note',
+          'A shared celebration over video call',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'If they\'re far away, these ideas on [how to surprise someone online](/surprise-someone-online-creative-ideas) can help you celebrate from a distance.',
+      },
+      { kind: 'h2', text: 'Congratulations Message Ideas' },
+      { kind: 'h3', text: 'Congratulations Message for Friend' },
+      {
+        kind: 'ul',
+        items: [
+          '"I knew you could do it! So proud of you, and so happy to be your friend."',
+          '"All those late nights paid off. Congratulations, you deserve every bit of this."',
+          '"You inspire me. Can\'t wait to celebrate with you."',
+        ],
+      },
+      { kind: 'h3', text: 'Short Congratulations Messages' },
+      {
+        kind: 'ul',
+        items: [
+          '"Well deserved!"',
+          '"So proud of you."',
+          '"You did it! Time to celebrate."',
+          '"Here\'s to your success and many more wins ahead."',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'If you\'d like to write something longer, this guide on [writing a heartfelt message](/write-heartfelt-message-any-occasion) offers a simple structure.',
+      },
+      { kind: 'h2', text: 'Ways to Celebrate Success From Afar' },
+      {
+        kind: 'ul',
+        items: [
+          'Send a digital congratulations card with a personal message',
+          'Schedule a gift to arrive on their first day or move-in day',
+          'Host a quick virtual toast with mutual friends',
+          'Record a voice note telling them exactly why you\'re proud',
+        ],
+      },
+      { kind: 'h2', text: 'Tips for Choosing a Congratulations Gift' },
+      {
+        kind: 'ul',
+        items: [
+          'Match the gift to the milestone. Career, home, and family wins call for different gifts.',
+          'Don\'t overspend. A personal gesture often matters more than price.',
+          'Act quickly. Celebrate while the news is still fresh.',
+          'Be specific in your message. Mention the effort or quality that led to their success.',
+        ],
+      },
+      { kind: 'h2', text: 'Celebrating Their Success in a Way They\'ll Remember' },
+      {
+        kind: 'p',
+        text: 'Achievements feel even better when the people we care about celebrate with us. A thoughtful congratulations gift tells someone you noticed, you\'re proud, and you\'re cheering them on. Choose an idea that fits their milestone, write a few honest words, and send it while the excitement is still fresh.',
+      },
+    ],
+    ctaHeading: 'Turn Your Pride Into a Gift They Can Keep',
+    ctaBody:
+      'Build a digital congratulations gift with photos, your message and a voice note on GEMS. It arrives the moment you send it.',
+    faqs: [
+      { q: 'What is a good congratulations gift?', a: 'A personalized digital gift, a celebration meal, or an experience voucher works for most achievements. Pairing any gift with a personal message makes it more meaningful.' },
+      { q: 'What should I write in a congratulations message?', a: 'Congratulate them, mention the effort behind their success, and share your excitement for what comes next. Keeping it specific makes it feel sincere.' },
+      { q: 'What is a good gift for someone starting a new job?', a: 'A planner, coffee gift card, learning subscription, or encouraging voice message are thoughtful options. A first-day breakfast delivery is a fun surprise.' },
+      { q: 'What can I give someone who just bought a new home?', a: 'Houseplants, local restaurant gift cards, and custom illustrations of their home are popular choices. A digital photo gift celebrating the milestone is also a sweet idea.' },
+      { q: 'How can I congratulate someone who lives far away?', a: 'Send a digital gift, schedule a food delivery, or host a virtual toast with friends. A recorded voice message adds a warm personal touch.' },
+    ],
+    related: [
+      { label: 'Instant gift ideas', path: '/instant-gift-ideas' },
+      { label: 'How to surprise someone online', path: '/surprise-someone-online-creative-ideas' },
+      { label: 'Create a virtual gift', path: '/create' },
+    ],
+  },
+  {
+    slug: 'digital-wedding-gift-ideas-cant-attend',
+    keyword: 'digital wedding gift ideas',
+    metaTitle: "Digital Wedding Gift Ideas When You Can't Attend",
+    metaDescription:
+      "Can't attend the wedding? Discover digital wedding gift ideas, heartfelt wedding wishes, and thoughtful ways to celebrate a couple from far away.",
+    layout: 'banner',
+    image: { key: 'wedding-digital', alt: 'Two gold wedding bands resting on white fabric' },
+    article: { datePublished: '2026-12-08', dateModified: '2026-12-08' },
+    h1: "Digital Wedding Gift Ideas When You Can't Attend in Person",
+    intro:
+      "Missing a wedding you care about can feel hard. Maybe it's a destination wedding, a clash with work, travel costs, or simply too much distance. Whatever the reason, you still want the couple to know you're celebrating with them. The good news is that a gift doesn't need to be carried into the venue to mean something. Digital wedding gift ideas let you send love, memories, and good wishes on the day itself.",
+    blocks: [
+      { kind: 'h2', text: "Is It Okay to Send a Gift If You Can't Attend a Wedding?" },
+      {
+        kind: 'p',
+        text: "Sending a gift when you can't attend is common and widely appreciated. It shows you care about the couple even if you can't be there. A few etiquette points to keep in mind:",
+      },
+      {
+        kind: 'ul',
+        items: [
+          'RSVP early and kindly so the couple can plan',
+          'Send your gift close to the wedding date, ideally before or on the day',
+          'Include a personal message so it doesn\'t feel like an obligation',
+          'Check the registry if the couple has one',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'Many couples use a wedding registry to list items or experiences they\'d like. Some also accept contributions toward a honeymoon or a home.',
+      },
+      { kind: 'h2', text: 'Why Choose a Digital Wedding Gift?' },
+      { kind: 'p', text: 'Digital gifts suit long distance celebrations well:' },
+      {
+        kind: 'ul',
+        items: [
+          'They arrive instantly, even on the wedding morning',
+          'No shipping to a venue or new address the couple hasn\'t settled into yet',
+          'They can include your voice and memories, not just an item',
+          "They don't add clutter while the couple is busy with the wedding",
+        ],
+      },
+      { kind: 'h2', text: 'Digital Wedding Gift Ideas' },
+      { kind: 'h3', text: '1. A Personalized Digital Gift Box' },
+      {
+        kind: 'p',
+        text: 'Combine photos of the couple, a heartfelt written message, and a recorded voice note in one keepsake. They can open it on the wedding day or during a quiet moment afterward. With GEMS, you can [create a personalized wedding gift with photos, your message, and a voice recording](/create) inside a 3D gift box, shared as a single link.',
+      },
+      { kind: 'h3', text: '2. A Video Message for the Reception' },
+      {
+        kind: 'p',
+        text: "Record a short, warm video message and send it to a family member or the couple's planner. Ask if they can play it at the reception or share it with the couple later. Keep it under one minute and focus on one memory and one wish.",
+      },
+      { kind: 'h3', text: '3. A Registry or Honeymoon Fund Contribution' },
+      {
+        kind: 'p',
+        text: 'If the couple has a registry or honeymoon fund online, contributing from afar is simple. Pair your contribution with a personal note so it feels warm.',
+      },
+      { kind: 'h3', text: '4. A "Story of Us" Photo Timeline' },
+      {
+        kind: 'p',
+        text: 'If you know the couple well, gather photos of them from the early days of their relationship to their engagement. Add captions that tell their story.',
+      },
+      { kind: 'h3', text: '5. An Experience Gift for After the Wedding' },
+      { kind: 'p', text: 'Gift a future experience they can enjoy together once things settle:' },
+      {
+        kind: 'ul',
+        items: [
+          'A dinner voucher at a restaurant near them',
+          'Tickets to a concert or show',
+          'A cooking class for two',
+          'A spa day or weekend activity',
+        ],
+      },
+      { kind: 'h3', text: '6. A Subscription for Their New Home' },
+      {
+        kind: 'p',
+        text: 'Practical subscriptions can be helpful for newlyweds setting up life together, such as a streaming service, a meal kit plan, or a recipe app.',
+      },
+      { kind: 'h3', text: '7. Recorded Blessings From Family' },
+      {
+        kind: 'p',
+        text: "Collect short voice or video blessings from relatives who couldn't attend. Combine them into one gift so the couple hears from everyone at once.",
+      },
+      { kind: 'h2', text: 'Wedding Gift for a Couple Far Away: Extra Ideas' },
+      {
+        kind: 'ul',
+        items: [
+          'Schedule a flower or cake delivery to their home after the honeymoon',
+          'Send a digital wedding card with a personal message',
+          'Write a letter for them to open on their first anniversary',
+          'Join a livestream of the ceremony if one is offered and send a message right after',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'If distance is a regular part of your relationships, this guide to [long distance gift ideas](/long-distance-gift-ideas) has more options.',
+      },
+      { kind: 'h2', text: 'Wedding Wishes for Couple' },
+      { kind: 'p', text: 'A few lines from the heart can mean as much as any gift. Adapt these:' },
+      {
+        kind: 'ul',
+        items: [
+          "\"Congratulations on your wedding day! I'm so sorry I can't be there, but I'm celebrating you both from afar. Wishing you a lifetime of love and laughter.\"",
+          '"Watching your love grow has been a joy. May your marriage be filled with patience, kindness, and endless adventures."',
+          '"Today you start your greatest chapter. I wish you a home full of love and a life full of shared dreams."',
+          '"Even from miles away, my heart is with you today. Congratulations to a perfect pair."',
+        ],
+      },
+      { kind: 'h3', text: 'Wedding Message for Friend' },
+      {
+        kind: 'ul',
+        items: [
+          "\"I can't believe the day is finally here. You've found someone who loves you as much as you deserve, and I couldn't be happier. I'm so sorry I can't be there in person, but I'll be raising a glass to you both. Congratulations!\"",
+          "\"From late-night talks about 'the one' to watching you marry them, it's been amazing to see your love story unfold. Wishing you both every happiness.\"",
+        ],
+      },
+      { kind: 'h3', text: 'Wedding Blessings Message' },
+      { kind: 'p', text: 'For a warm, traditional tone:' },
+      {
+        kind: 'ul',
+        items: [
+          '"May your love grow stronger with every passing year."',
+          '"Wishing you a marriage built on trust, respect, and joy."',
+          '"May your home always be filled with peace, love, and laughter."',
+        ],
+      },
+      {
+        kind: 'p',
+        text: "If you'd like help putting your feelings into words, this guide on [writing a heartfelt message](/write-heartfelt-message-any-occasion) offers a simple formula.",
+      },
+      { kind: 'h2', text: 'Destination Wedding Gift Ideas' },
+      { kind: 'p', text: "Destination weddings often mean many guests can't make it. Thoughtful options include:" },
+      {
+        kind: 'ul',
+        items: [
+          'A contribution toward excursions or experiences at their destination',
+          'A travel journal or digital photo album for honeymoon memories',
+          'A voice message they can listen to on the journey',
+          'A future dinner or experience to enjoy when they return home',
+        ],
+      },
+      { kind: 'h2', text: 'Tips for Sending a Wedding Gift From Afar' },
+      {
+        kind: 'ul',
+        items: [
+          'Time it well. Send digital gifts on the wedding morning or the day before.',
+          'Keep the message about them, not why you couldn\'t come.',
+          'Coordinate with family if you want a video played at the event.',
+          'Follow up after the honeymoon with a call or message.',
+        ],
+      },
+      { kind: 'h2', text: "Celebrating Their Love, Even From Far Away" },
+      {
+        kind: 'p',
+        text: "Not being at a wedding doesn't mean missing the moment entirely. A personal gift, a heartfelt message, or a recorded blessing can still make you part of the couple's day. Choose something that reflects your relationship with them, add a few honest words, and send it in time for the celebration. Couples often remember these thoughtful gestures long after the wedding ends.",
+      },
+    ],
+    ctaHeading: 'Be Part of Their Day From Anywhere',
+    ctaBody:
+      'Send the couple a digital gift box with photos, your wishes and a voice note on GEMS. One link, right on time.',
+    faqs: [
+      { q: "What should I give if I can't attend a wedding?", a: 'A registry contribution, a personalized digital gift, or an experience voucher are all thoughtful choices. Adding a heartfelt message makes any gift feel more personal.' },
+      { q: "Should I still send a gift if I decline a wedding invitation?", a: "Many guests choose to send a gift even if they can't attend, as a way to celebrate the couple. It's a kind gesture, though the amount and type are up to you." },
+      { q: "What can I write in a wedding card if I can't attend?", a: "Congratulate the couple, say you're celebrating them from afar, and share a wish for their marriage. Keep the focus on them rather than on why you're missing it." },
+      { q: 'Are digital wedding gifts appropriate?', a: "Digital gifts are appropriate when they're personal and thoughtful, such as a photo and voice keepsake or an experience gift. They're especially useful for guests who live far away." },
+      { q: "When should I send a wedding gift if I'm not attending?", a: 'Send it shortly before or on the wedding day so it arrives at the right moment. Digital gifts can be sent the same morning.' },
+    ],
+    related: [
+      { label: 'Long distance gift ideas', path: '/long-distance-gift-ideas' },
+      { label: 'Write a heartfelt message', path: '/write-heartfelt-message-any-occasion' },
+      { label: 'Create a virtual gift', path: '/create' },
+    ],
+  },
+  {
+    slug: 'mothers-day-gift-ideas-personal-no-shipping',
+    keyword: "Mother's Day gift ideas",
+    metaTitle: "Mother's Day Gift Ideas That Feel Truly Personal",
+    metaDescription:
+      "Discover Mother's Day gift ideas that feel personal and need no shipping, plus heartfelt messages from a son or a daughter and last-minute ideas.",
+    layout: 'banner',
+    image: { key: 'mothers-day-gift', alt: "Mother's Day card with floral illustrations beside a bouquet of flowers" },
+    article: { datePublished: '2026-12-08', dateModified: '2026-12-08' },
+    h1: "Mother's Day Gift Ideas That Feel Personal (No Shipping Needed)",
+    intro:
+      "Moms often say they don't want anything for Mother's Day. What they usually mean is that they don't want more things. What they do want is to feel appreciated, remembered, and loved. The most meaningful Mother's Day gift ideas tend to be personal rather than expensive. A heartfelt message, a few favorite photos, or your recorded voice can mean more than anything from a store.",
+    blocks: [
+      { kind: 'h2', text: 'When Is Mother\'s Day?' },
+      { kind: 'p', text: 'The date depends on where you live. Mother\'s Day is celebrated on different days around the world:' },
+      {
+        kind: 'ul',
+        items: [
+          'United States, Canada, Pakistan, India, Australia, and many other countries: the second Sunday of May',
+          'United Kingdom and Ireland: Mothering Sunday, which falls in March or early April',
+          'Many Arab countries: 21 March',
+        ],
+      },
+      { kind: 'p', text: 'If your mom lives in another country, check her local date so your gift arrives on the right day.' },
+      { kind: 'h2', text: 'What Makes a Mother\'s Day Gift Feel Personal?' },
+      { kind: 'p', text: 'A personal gift usually does at least one of these things:' },
+      {
+        kind: 'ul',
+        items: [
+          'Recalls a shared memory from childhood or recent years',
+          'Thanks her for something specific, not just "everything"',
+          'Shows you notice who she is, beyond being "Mom"',
+          'Gives her time with you, in person or online',
+        ],
+      },
+      { kind: 'h2', text: "Mother's Day Gift Ideas That Need No Shipping" },
+      { kind: 'h3', text: '1. A Photo and Voice Message Gift' },
+      {
+        kind: 'p',
+        text: 'Gather photos from your childhood, family holidays, and recent visits. Record a short voice note telling her what she means to you and add a written message. With GEMS, you can [create a Mother\'s Day gift with photos and a voice note](/create) inside a 3D gift box. She opens it with one link on her phone, with no app or account needed.',
+      },
+      { kind: 'h3', text: '2. A "Reasons I Love You, Mom" List' },
+      {
+        kind: 'p',
+        text: 'Write a list of reasons you appreciate her. Mix big things, like the sacrifices she made, with small ones, like the way she always saves you the last piece of cake.',
+      },
+      { kind: 'h3', text: '3. A Recorded Message From the Grandkids' },
+      {
+        kind: 'p',
+        text: 'If you have children, ask them to record a song, a drawing explanation, or a simple "Happy Mother\'s Day, Grandma." Grandmothers often treasure these recordings.',
+      },
+      { kind: 'h3', text: '4. A Then-and-Now Photo Story' },
+      {
+        kind: 'p',
+        text: 'Pair photos of her holding you as a baby with recent photos of you together. Add captions about how much she has shaped your life. This guide to [personalized photo gift ideas](/personal-photo-gift-without-printing) explains how to choose and arrange photos well.',
+      },
+      { kind: 'h3', text: '5. An Online Class She\'d Enjoy' },
+      {
+        kind: 'p',
+        text: 'Think about her interests. She might enjoy a gardening, painting, baking, or yoga class online. Better yet, take it together over video call.',
+      },
+      { kind: 'h3', text: '6. A Meal Delivered to Her Door' },
+      {
+        kind: 'p',
+        text: "Order her favorite meal or dessert from a local restaurant using a delivery app in her city. It gives her a break from cooking on her special day.",
+      },
+      { kind: 'h3', text: '7. A Heartfelt Letter' },
+      {
+        kind: 'p',
+        text: 'Write a letter about a moment when she made a real difference in your life. Many mothers keep letters like this for years.',
+      },
+      { kind: 'h3', text: '8. A Subscription She\'ll Use' },
+      {
+        kind: 'p',
+        text: "An audiobook, streaming, or magazine subscription keeps giving all year and reminds her of you each time she uses it.",
+      },
+      { kind: 'h2', text: "Mother's Day Gift Ideas by Relationship" },
+      { kind: 'h3', text: "Mother's Day Gift for Wife" },
+      { kind: 'p', text: 'If your wife is a mother, help your children celebrate her:' },
+      {
+        kind: 'ul',
+        items: [
+          'A video of the kids saying why they love her',
+          'A morning off with breakfast prepared for her',
+          'A photo story of her journey as a mom',
+          'A personal note from you thanking her for everything she does',
+        ],
+      },
+      { kind: 'h3', text: 'Gift for a New Mom' },
+      { kind: 'p', text: "First Mother's Day can feel emotional. Thoughtful ideas include:" },
+      {
+        kind: 'ul',
+        items: [
+          "A digital album of the baby's first months",
+          'A meal delivery so she can rest',
+          'A voice message from family celebrating her',
+          'A letter "from the baby" written by her partner',
+        ],
+      },
+      { kind: 'h3', text: 'Gift for Mom Who Lives Far Away' },
+      {
+        kind: 'p',
+        text: "If you're separated by distance, a digital gift arrives on time without shipping delays. Pair it with a video call so you can see her reaction.",
+      },
+      { kind: 'h2', text: "Mother's Day Message Ideas" },
+      { kind: 'h3', text: "Mother's Day Message From Daughter" },
+      {
+        kind: 'p',
+        text: '"Mom, you taught me how to be strong, kind, and brave, often without saying a word. Everything good in me started with you. Happy Mother\'s Day. I love you more than I can say."',
+      },
+      { kind: 'h3', text: "Mother's Day Message From Son" },
+      {
+        kind: 'p',
+        text: '"Thank you for every sacrifice I didn\'t notice growing up. I notice now, and I\'m grateful every day. Happy Mother\'s Day to the strongest woman I know."',
+      },
+      { kind: 'h3', text: 'Short Mother\'s Day Card Messages' },
+      {
+        kind: 'ul',
+        items: [
+          '"Thank you for loving me before I knew how to love myself."',
+          '"You\'re my first home and my forever friend."',
+          '"Every year I realize more how lucky I am to have you."',
+          '"Happy Mother\'s Day to the heart of our family."',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'For help writing your own words, read our guide on [how to write a heartfelt message](/write-heartfelt-message-any-occasion).',
+      },
+      { kind: 'h2', text: "Mother's Day Surprise Ideas" },
+      {
+        kind: 'ul',
+        items: [
+          'Send a digital gift that arrives first thing in the morning',
+          'Organize a family video call with siblings and grandkids',
+          'Ask a local friend to drop off flowers or a cake',
+          'Recreate a favorite family recipe and share photos with her',
+          'Play a recorded message from the whole family during lunch',
+        ],
+      },
+      { kind: 'h2', text: "Last-Minute Mother's Day Gift Ideas" },
+      { kind: 'p', text: 'Forgot to plan ahead? These options can be ready within an hour:' },
+      {
+        kind: 'ul',
+        items: [
+          'A personalized digital gift with photos and a voice note',
+          'A heartfelt voice message sent at breakfast time',
+          'An e-gift card for her favorite shop or cafe',
+          'An online class or subscription',
+          'A food delivery scheduled for lunch',
+        ],
+      },
+      { kind: 'h2', text: 'Common Mistakes to Avoid' },
+      {
+        kind: 'ul',
+        items: [
+          'Buying a generic gift without a personal message',
+          'Choosing something that adds more household chores',
+          'Forgetting the date if she lives in another country',
+          'Making the gift about what you like instead of what she enjoys',
+        ],
+      },
+      { kind: 'h2', text: "Showing Mom She's Appreciated, Every Year" },
+      {
+        kind: 'p',
+        text: "Mother's Day is one day, but the feeling behind your gift can last much longer. The gifts mothers tend to keep are the ones that remind them they're loved and their efforts were noticed. Pick one idea from this guide, add a memory only the two of you share, and send it in time for her morning. It may become one of her favorite gifts.",
+      },
+    ],
+    ctaHeading: 'Give Mom Something She Will Keep',
+    ctaBody:
+      'Build a Mother\'s Day gift box with family photos, your message and a voice note on GEMS. No shipping, no app, just one link.',
+    faqs: [
+      { q: 'What is a good Mother\'s Day gift that feels personal?', a: 'A gift with family photos, a heartfelt letter, or a recorded voice message often feels most personal. Mentioning specific memories makes it even more meaningful.' },
+      { q: 'What can I send my mom for Mother\'s Day if I live far away?', a: 'A digital gift with photos and a voice note arrives instantly without shipping. Pair it with a video call or a local food delivery for an extra touch.' },
+      { q: 'What should I write in a Mother\'s Day card?', a: 'Thank her for something specific, share a favorite memory, and tell her what she means to you. A few honest sentences are enough.' },
+      { q: 'What is a good last-minute Mother\'s Day gift?', a: 'Digital gifts, voice messages, e-gift cards, and online subscriptions can all be sent within minutes. Adding a personal note keeps them from feeling rushed.' },
+      { q: 'When is Mother\'s Day celebrated?', a: 'Many countries celebrate it on the second Sunday of May, while the UK observes Mothering Sunday in March or early April. Check your mom\'s local date if she lives abroad.' },
+    ],
+    related: [
+      { label: 'Write a heartfelt message', path: '/write-heartfelt-message-any-occasion' },
+      { label: 'Photo gifts without printing', path: '/personal-photo-gift-without-printing' },
+      { label: 'Create a virtual gift', path: '/create' },
+    ],
+  },
+  {
+    slug: 'virtual-graduation-gift-ideas-celebrate',
+    keyword: 'virtual graduation gift',
+    metaTitle: 'Virtual Graduation Gift Ideas for Their Big Day',
+    metaDescription:
+      'Explore virtual graduation gift ideas that feel personal, plus proud of you messages and online party tips for high school and college graduates.',
+    layout: 'banner',
+    image: { key: 'graduation-virtual', alt: 'Graduates in black robes throwing their caps in the air' },
+    article: { datePublished: '2026-12-08', dateModified: '2026-12-08' },
+    h1: 'Virtual Graduation Gift Ideas to Celebrate Their Big Day',
+    intro:
+      "Graduation marks years of late nights, exams, and hard work. Whether it's high school, college, or a postgraduate degree, it's a moment worth celebrating properly. But you can't always be there in person. Distance, work, or travel costs may keep you from the ceremony. A virtual graduation gift lets you celebrate the graduate on the day, wherever you are.",
+    blocks: [
+      { kind: 'h2', text: 'What Makes a Good Graduation Gift?' },
+      {
+        kind: 'p',
+        text: 'A graduation is both an ending and a beginning. The best gifts honor what the graduate achieved and support what comes next. Good graduation gifts usually:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          'Recognize the effort behind the achievement',
+          'Capture memories from their school or college years',
+          'Help with the next step, such as a new job, city, or course',
+          'Feel personal, not generic',
+        ],
+      },
+      { kind: 'h2', text: 'Virtual Graduation Gift Ideas' },
+      { kind: 'h3', text: '1. A Digital Graduation Memory Box' },
+      {
+        kind: 'p',
+        text: "Collect photos from their first day of school to graduation day. Add a recorded voice message and a short note about how proud you are. With GEMS, you can [create a personalized graduation gift with photos, a voice note, and a message](/create) inside a 3D gift box. The graduate opens it with one link on any device.",
+      },
+      { kind: 'h3', text: '2. A "Then and Now" Photo Story' },
+      {
+        kind: 'p',
+        text: "Pair a childhood or first-year photo with a recent one. Add captions about how much they've grown. This works especially well for parents sending a gift to a son or daughter. This guide on [photo gifts without printing](/personal-photo-gift-without-printing) explains how to choose and arrange the right pictures.",
+      },
+      { kind: 'h3', text: '3. A Video Message Montage' },
+      {
+        kind: 'p',
+        text: 'Ask family, friends, teachers, or classmates to record short congratulations clips. Combine them into one video the graduate can keep.',
+      },
+      { kind: 'h3', text: '4. Online Courses for Their Next Step' },
+      {
+        kind: 'p',
+        text: "If they're starting a career, an online course in a useful skill can be practical and thoughtful. Examples include:",
+      },
+      {
+        kind: 'ul',
+        items: [
+          'Public speaking or presentation skills',
+          'Coding, design, or data tools',
+          'A new language',
+          'Personal finance basics',
+        ],
+      },
+      { kind: 'h3', text: '5. Professional Tools and Subscriptions' },
+      { kind: 'p', text: 'New graduates often need tools for job hunting or work. Consider:' },
+      {
+        kind: 'ul',
+        items: [
+          'A premium subscription to a career or networking platform',
+          'A professional resume design or review service',
+          'Productivity or note-taking app subscriptions',
+          'An e-book or audiobook subscription',
+        ],
+      },
+      { kind: 'h3', text: '6. Digital Gift Cards for Their New Life' },
+      {
+        kind: 'p',
+        text: 'Moving to a new city? Gift cards for food delivery, transport, or home essentials help with the transition. Pair one with a personal note so it feels considered.',
+      },
+      { kind: 'h3', text: '7. A Letter to Open on Their First Day of Work' },
+      {
+        kind: 'p',
+        text: 'Write a letter they can read when they start their first job or next course. Share advice, encouragement, and a reminder that you believe in them.',
+      },
+      { kind: 'h3', text: '8. A Graduation Memories Playlist' },
+      {
+        kind: 'p',
+        text: "Create a playlist of songs from their school or college years, such as tracks from trips, parties, or study sessions.",
+      },
+      { kind: 'h2', text: 'Graduation Gift Ideas by Recipient' },
+      { kind: 'h3', text: 'Graduation Gift for Son or Daughter' },
+      {
+        kind: 'ul',
+        items: [
+          'A photo timeline from their first day of school',
+          'A heartfelt letter from both parents',
+          'A voice message from grandparents',
+          'A contribution toward their next goal',
+        ],
+      },
+      { kind: 'h3', text: 'Graduation Gift for Best Friend' },
+      {
+        kind: 'ul',
+        items: [
+          'A throwback photo story of your school memories',
+          'A virtual celebration with your friend group',
+          'A funny video montage from classmates',
+          'Tickets to a concert or event to celebrate together',
+        ],
+      },
+      { kind: 'h3', text: 'College Graduation Gift' },
+      {
+        kind: 'ul',
+        items: [
+          'Career tools or online courses',
+          'A digital memory gift of their college years',
+          "Essentials for their first apartment",
+        ],
+      },
+      { kind: 'h3', text: 'High School Graduation Gift Ideas' },
+      {
+        kind: 'ul',
+        items: [
+          'A "good luck at college" care package delivery',
+          'A memory book of school years',
+          'A letter with advice for the next chapter',
+        ],
+      },
+      { kind: 'h2', text: 'Graduation Message Ideas' },
+      { kind: 'h3', text: 'Graduation Message for Son' },
+      {
+        kind: 'p',
+        text: "\"Watching you walk across that stage made every early morning and late night worth it. We're so proud of the man you're becoming. The world is lucky to have you.\"",
+      },
+      { kind: 'h3', text: 'Graduation Message for Daughter' },
+      {
+        kind: 'p',
+        text: "\"You worked so hard for this moment, and you did it with kindness and courage. We can't wait to see where your dreams take you. We're proud of you, always.\"",
+      },
+      { kind: 'h3', text: 'Proud of You Messages for Any Graduate' },
+      {
+        kind: 'ul',
+        items: [
+          '"Congratulations, graduate! All your hard work paid off. I\'m so proud of you."',
+          '"You didn\'t just earn a degree. You proved what you\'re capable of."',
+          '"This is only the beginning. Go show the world what you\'ve got."',
+          '"Celebrating you today and cheering for you in everything that comes next."',
+        ],
+      },
+      { kind: 'h2', text: 'Online Graduation Celebration Ideas' },
+      {
+        kind: 'p',
+        text: 'If the family is spread across cities, a virtual party can bring everyone together:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          'Livestream the ceremony if the school offers it, and watch together on a video call',
+          'Host a virtual toast with family and friends at a set time',
+          "Play a trivia game about the graduate's school years",
+          'Share a slideshow of photos during the call',
+          'Send food delivery to the graduate so they can celebrate at home',
+        ],
+      },
+      {
+        kind: 'p',
+        text: 'For more ways to make the day special, check out these ideas on [how to surprise someone online](/surprise-someone-online-creative-ideas).',
+      },
+      { kind: 'h2', text: 'Graduation Surprise Ideas' },
+      {
+        kind: 'ul',
+        items: [
+          'Schedule a gift to arrive the morning of the ceremony',
+          'Have friends flood their phone with congratulations voice notes',
+          'Surprise them with a video from a favorite teacher or mentor',
+          'Plan a surprise appearance on the family video call',
+        ],
+      },
+      { kind: 'h2', text: 'Tips for Choosing a Graduation Gift' },
+      {
+        kind: 'ul',
+        items: [
+          'Think about their next step. Job, travel, or further study can guide your choice.',
+          'Mix practical with sentimental. A useful gift plus a heartfelt message works well.',
+          'Time it right. Send it on graduation day or just before.',
+          'Keep the message personal. Mention a specific challenge they overcame.',
+        ],
+      },
+      { kind: 'h2', text: 'Honoring Their Achievement, Wherever You Are' },
+      {
+        kind: 'p',
+        text: "Graduation is a milestone the graduate will remember for life. Even if you can't be in the audience, your words and gift can still be part of that memory. Choose a gift that celebrates what they achieved, add a message that tells them how proud you are, and send it in time for their big day.",
+      },
+    ],
+    ctaHeading: 'Celebrate the Graduate With One Link',
+    ctaBody:
+      'Build a graduation memory box with photos, a voice note and your message on GEMS. They open it wherever the day takes them.',
+    faqs: [
+      { q: 'What is a good virtual graduation gift?', a: 'A digital memory gift with photos and a voice message, an online course, or a video montage from loved ones are thoughtful choices. Personal touches make the gift more meaningful.' },
+      { q: 'What should I write in a graduation message?', a: 'Congratulate them, mention the effort they put in, and share your excitement for their future. A specific memory or challenge they overcame makes it personal.' },
+      { q: 'How can I celebrate a graduation online?', a: 'Watch the ceremony livestream together, host a virtual toast, or share a photo slideshow on a video call. Sending food delivery adds a fun in-person touch.' },
+      { q: 'What is a good college graduation gift?', a: "Career tools, online courses, and digital memory gifts of their college years work well. Gift cards for essentials can help if they're moving to a new city." },
+      { q: 'When should I send a graduation gift?', a: 'Send it on graduation day or a day before so it arrives at the right moment. Digital gifts are ideal because they arrive instantly.' },
+    ],
+    related: [
+      { label: 'How to surprise someone online', path: '/surprise-someone-online-creative-ideas' },
+      { label: 'Photo memory video gift', path: '/photo-memory-video-gift' },
+      { label: 'Create a virtual gift', path: '/create' },
     ],
   },
 ];

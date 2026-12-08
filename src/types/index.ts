@@ -126,6 +126,11 @@ export const LANDING_VIEWS = [
   'surprise-someone-online-creative-ideas',
   'write-heartfelt-message-any-occasion',
   'gift-ideas-for-people-who-have-everything',
+  'anniversary-message-ideas-milestone-year',
+  'congratulations-gift-ideas-every-achievement',
+  'digital-wedding-gift-ideas-cant-attend',
+  'mothers-day-gift-ideas-personal-no-shipping',
+  'virtual-graduation-gift-ideas-celebrate',
 ] as const;
 
 export type LandingView = (typeof LANDING_VIEWS)[number];
